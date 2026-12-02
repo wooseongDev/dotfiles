@@ -1,8 +1,12 @@
 [user]
 	name = wooseongDev
 	email = wooseong.dev@gmail.com
+
 [core]
 	excludesFile = ~/.gitignore
+
+[init]
+	defaultBranch = main
 
 [credential "https://github.com"]
 	helper =
