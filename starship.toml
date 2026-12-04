@@ -1,1 +1,47 @@
-"$schema" = 'https://starship.rs/config-schema.json'
+"$schema" = "https://starship.rs/config-schema.json"
+
+right_format = "$cmd_duration"
+format = """
+$hostname\
+$directory\
+$git_branch\
+$nodejs\
+$rust\
+$terraform\
+$line_break\
+$character\
+"""
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[](bold red)"
+
+[cmd_duration]
+format = "[ $duration]($style)"
+min_time = 1000
+
+[hostname]
+disabled = false
+format = "[$hostname  ]($style)"
+
+[directory]
+format = "[ $path  ]($style)"
+truncate_to_repo = false
+truncation_length = 0
+
+[git_branch]
+format = "[$symbol$branch  ]($style)"
+symbol = " "
+
+[nodejs]
+format = "[$symbol$version  ]($style)"
+symbol = " "
+
+[rust]
+format = "[$symbol$version  ]($style)"
+symbol = " "
+
+[terraform]
+format = "[$symbol$workspace  ]($style)"
+symbol = " "
+detect_files = [".terraform-version"]
