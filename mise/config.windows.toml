@@ -16,6 +16,7 @@
 "~/.config/mise/config.windows.toml" = { source = "~/workspace/wooseong/dotfiles/mise/config.windows.toml" }
 "~/.config/mise/miserc.toml" = { source = "~/workspace/wooseong/dotfiles/.miserc.toml" }
 "~/.config/powershell/profile.ps1" = { source = "~/workspace/wooseong/dotfiles/powershell/profile.ps1", mode = "copy" }
+"~/AppData/Roaming/rex/init.lua" = { source = "~/workspace/wooseong/dotfiles/rex/init.windows.lua", mode = "copy" }
 
 [bootstrap.hooks.post-dotfiles]
 description = "Load the managed profile from the current user's PowerShell 7 profile"

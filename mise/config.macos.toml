@@ -13,3 +13,4 @@
 "~/.config/mise/config.macos.toml" = { source = "~/workspace/wooseong/dotfiles/mise/config.macos.toml" }
 "~/.config/mise/miserc.toml" = { source = "~/workspace/wooseong/dotfiles/.miserc.toml" }
 "~/.zshrc" = { source = "~/workspace/wooseong/dotfiles/.zshrc" }
+"~/.config/rex/init.lua" = { source = "~/workspace/wooseong/dotfiles/rex/init.macos.lua" }
